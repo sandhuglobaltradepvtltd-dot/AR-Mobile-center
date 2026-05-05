@@ -1,0 +1,93 @@
+// ✅ FULL WORKING DEPLOY READY PROJECT (VITE + REACT) // Use this App.jsx in a Vite React project (NO extra libraries needed)
+
+import React from "react";
+
+export default function App() { return ( <div style={{ fontFamily: "sans-serif", background: "#0b0f1a", color: "white", minHeight: "100vh" }}>
+
+{/* HEADER */}
+  <header style={{ padding: "40px 20px", textAlign: "center", borderBottom: "2px solid gold" }}>
+    <h1 style={{ fontSize: "40px", color: "gold" }}>
+      AR Mobile Center & Computer Zone
+    </h1>
+    <p style={{ fontSize: "18px", opacity: 0.8 }}>
+      Luxury Mobile • Computer • iPhone Wholesale
+    </p>
+  </header>
+
+  {/* HERO */}
+  <section style={{ padding: "40px 20px", textAlign: "center" }}>
+    <h2 style={{ fontSize: "28px", color: "gold" }}>
+      Professional Repair & Tech Services
+    </h2>
+    <p style={{ maxWidth: "700px", margin: "10px auto", opacity: 0.8 }}>
+      We provide mobile repairing, laptop services, hardware & software solutions,
+      iPhone wholesale deals, accessories and graphic designing services in Lahore.
+    </p>
+
+    <div style={{ marginTop: "20px" }}>
+      <a href="tel:03174851408" style={btnStyle}>Call Now</a>
+      <a href="https://wa.me/923174851408" style={{ ...btnStyle, marginLeft: "10px", background: "gold", color: "black" }}>
+        WhatsApp
+      </a>
+    </div>
+  </section>
+
+  {/* SERVICES */}
+  <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(250px,1fr))", gap: "20px", padding: "20px" }}>
+
+    {[
+      ["📱 Mobile Repair", "All mobile brands repairing & unlocking"],
+      ["💻 Computer Repair", "Laptop & desktop repair services"],
+      ["🧠 Software Solutions", "Windows install, software fixing"],
+      ["📦 iPhone Wholesale", "Best wholesale prices available"],
+      ["🎨 Graphic Design", "Resume & design services"],
+    ].map((item, i) => (
+      <div key={i} style={cardStyle}>
+        <h3 style={{ color: "gold" }}>{item[0]}</h3>
+        <p style={{ opacity: 0.8 }}>{item[1]}</p>
+      </div>
+    ))}
+  </section>
+
+  {/* TESTIMONIALS */}
+  <section style={{ padding: "40px 20px" }}>
+    <h2 style={{ textAlign: "center", color: "gold" }}>Customer Reviews</h2>
+
+    <div style={{ display: "flex", gap: "20px", flexWrap: "wrap", justifyContent: "center" }}>
+      {["Best service in Lahore!", "Very fast repair work", "Trusted shop for iPhones"].map((t, i) => (
+        <div key={i} style={cardStyle}>
+          "{t}"
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* BOOKING */}
+  <section style={{ padding: "40px 20px", textAlign: "center" }}>
+    <h2 style={{ color: "gold" }}>Repair Booking</h2>
+    <input placeholder="Name" style={inputStyle} />
+    <input placeholder="Phone" style={inputStyle} />
+    <textarea placeholder="Issue" style={{ ...inputStyle, height: "80px" }} />
+    <br />
+    <button style={btnStyle}>Submit Booking</button>
+  </section>
+
+  {/* FOOTER */}
+  <footer style={{ padding: "30px", borderTop: "1px solid gold", textAlign: "center" }}>
+    <p>📞 0317-4851408 | 0323-4752150</p>
+    <p>📍 Manawala near DHA Phase 8, Lahore</p>
+    <p>📘 Facebook: Danish Sandhu jutt</p>
+    <p>▶ YouTube: Danish Sandhu Official</p>
+    <p>🎵 TikTok: Danish Sandhu 1</p>
+    <p>© 2026 AR Mobile Center</p>
+  </footer>
+
+</div>
+
+); }
+
+// STYLES const btnStyle = { padding: "10px 20px", background: "#111", color: "white", border: "1px solid gold", borderRadius: "8px", textDecoration: "none", display: "inline-block", };
+
+const cardStyle = { background: "#111827", padding: "20px", borderRadius: "12px", border: "1px solid gold", minWidth: "200px", };
+
+const inputStyle = { display: "block", margin: "10px auto", padding: "10px", width: "80%", maxWidth: "400px", borderRadius: "8px", border: "1px solid gold", background: "#111", color: "white", };
